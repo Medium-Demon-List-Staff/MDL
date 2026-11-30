@@ -1,0 +1,42 @@
+{
+    "id": 109684735,
+    "name": "EQUIS",
+    "author": "EVILF",
+    "creators": [],
+    "verifier": "EVILF",
+    "verification": "https://youtu.be/xSbMrEn4ipo",
+    "showcase": "",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "Kelonerii_",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "yoshi",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "tomm",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Chonkey",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "LifelessComputer",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
