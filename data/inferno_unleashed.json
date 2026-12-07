@@ -1,0 +1,30 @@
+{
+    "id": 4952765,
+    "name": "Inferno Unleashed",
+    "author": "Toxic GD",
+    "creators": [],
+    "verifier": "Toxic GD",
+    "verification": "https://youtu.be/7rzAH6VMW3w?si=D_GTzU_9S56Xyd0Q",
+    "showcase": "",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "tomm",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "yoshi",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Chonkey",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
