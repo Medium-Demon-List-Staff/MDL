@@ -193,6 +193,12 @@
             "link": "https://www.bilibili.com/video/BV1xe4y197bv/?spm_id_from=333.1387.search.video_card.click",
             "percent": 100,
             "hz": 240    
+        },
+        {
+            "user": "BillCipher74",
+            "link": "https://www.youtube.com/watch?v=9n2RhbpE4Uo",
+            "percent": 100,
+            "hz": 240    
         }
     ]
 }
