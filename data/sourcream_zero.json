@@ -1,0 +1,48 @@
+{
+    "id": 47336306,
+    "name": "SourCream Zero",
+    "author": "Riky2610",
+    "creators": [],
+    "verifier": "Riky2610",
+    "verification": "https://youtu.be/CdWrydo_fvw",
+    "showcase": "",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "Ace",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "yoshi",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Identity",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "LifelessComputer",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "tomm",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Pendeura",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
