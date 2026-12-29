@@ -1,0 +1,60 @@
+{
+    "id": 38627341,
+    "name": "Woah",
+    "author": "TheDevon",
+    "creators": [],
+    "verifier": "TheDevom",
+    "verification": "https://www.youtube.com/watch?v=Te5ixhe0umQ",
+    "showcase": "",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "tomm",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "yoshi",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "ItsmeWinzz",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Zirclez",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "LifelessComputer",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Ace",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Tooty56a2",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Beulraeki",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
